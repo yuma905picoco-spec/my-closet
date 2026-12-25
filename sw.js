@@ -1,8 +1,8 @@
-const CACHE_NAME = 'my-closet-v1.56-fixed-selection-cards';
+const CACHE_NAME = 'my-closet-v1.57-packing-photo-grid';
 const APP_SHELL = [
   './',
   './index.html',
-  './manifest.webmanifest?v=1.56',
+  './manifest.webmanifest?v=1.57',
   './icon-192.svg',
   './icon-512.svg'
 ];
